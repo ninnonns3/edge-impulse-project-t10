@@ -1,0 +1,13 @@
+*.eim
+
+_pycache_/
+*.pyc
+*.pyo
+
+venv/
+env/
+
+.DS_Store
+Thumbs.db
+
+*.log
